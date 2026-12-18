@@ -10,7 +10,7 @@
 /api/                    @marthek81
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @ness-i
 
 # Rôle 3 — Plateforme
 /infra/                  @Amande-bld
