@@ -22,7 +22,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @Amande-bld | Plateforme | Blanchard Amandine |
 
 ### Rôle 4 — CI & Ops
 
