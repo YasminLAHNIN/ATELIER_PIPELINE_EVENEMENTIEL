@@ -10,7 +10,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @marthek81 | API | Marthe KAMAGATE |
 
 ### Rôle 2 — Worker
 
